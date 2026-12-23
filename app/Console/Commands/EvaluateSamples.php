@@ -18,6 +18,8 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Storage;
+use Laravel\Ai\Exceptions\ProviderOverloadedException;
+use Laravel\Ai\Exceptions\RateLimitedException;
 use Throwable;
 
 class EvaluateSamples extends Command
@@ -80,7 +82,9 @@ class EvaluateSamples extends Command
             $startedAt = microtime(true);
 
             try {
-                app(InvoiceProcessor::class)->process($invoice);
+                // Provider limits say nothing about accuracy, so wait them out.
+                retry([15_000, 30_000, 60_000], fn () => app(InvoiceProcessor::class)->process($invoice),
+                    when: fn (Throwable $e) => $e instanceof RateLimitedException || $e instanceof ProviderOverloadedException);
             } catch (Throwable $e) {
                 $counts['errors']++;
                 $rows[] = [$sample['file'], 'error', mb_strimwidth($e->getMessage(), 0, 70, '...')];
@@ -121,7 +125,7 @@ class EvaluateSamples extends Command
         $this->line("Clean invoices approved without a person: {$counts['clean_auto']}/{$counts['clean']}");
         $this->line("Problem invoices held with the right reason: {$counts['issue_found']}/{$counts['bad']}");
         $this->line("Problem invoices approved by mistake: {$counts['bad_auto']}");
-        $this->line('Average time per invoice: '.round(1000 * $elapsed / max(1, $total)).' ms');
+        $this->line('Average time per invoice: '.round((float) (AiRun::whereNull('error')->avg('latency_ms') ?? 1000 * $elapsed / max(1, $total))).' ms');
         $this->line('Tokens: '.number_format((int) AiRun::sum('input_tokens')).' in, '.number_format((int) AiRun::sum('output_tokens')).' out');
 
         if ($counts['errors'] > 0) {

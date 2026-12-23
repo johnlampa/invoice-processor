@@ -4,9 +4,8 @@ namespace App\Data;
 
 use App\Exceptions\UnreadableInvoice;
 use App\Support\Money;
-use Illuminate\Support\Carbon;
+use App\Support\PrintedDates;
 use Illuminate\Support\Facades\Validator;
-use Throwable;
 
 final readonly class ExtractedInvoice
 {
@@ -32,7 +31,7 @@ final readonly class ExtractedInvoice
     ) {}
 
     /**
-     * Amounts arrive as printed text and are parsed here, so an extractor never does arithmetic.
+     * Amounts and dates arrive as printed text and are parsed here, so an extractor never interprets them.
      *
      * @param  array<string, mixed>  $data
      * @param  list<string>  $unverified
@@ -66,13 +65,19 @@ final readonly class ExtractedInvoice
         $valid = $validator->validated();
         $text = fn (string $key): ?string => ($value = trim((string) ($valid[$key] ?? ''))) === '' ? null : $value;
 
+        $dates = PrintedDates::resolve($text('invoice_date'), $text('due_date'));
+
+        if ($dates->ambiguous) {
+            $unverified = array_values(array_unique([...$unverified, 'invoice_date']));
+        }
+
         return new self(
             vendorName: $text('vendor_name'),
             taxId: $text('tax_id'),
             invoiceNumber: $text('invoice_number'),
             poNumber: $text('po_number'),
-            invoiceDate: self::date($text('invoice_date')),
-            dueDate: self::date($text('due_date')),
+            invoiceDate: $dates->issued,
+            dueDate: $dates->due,
             currency: strtoupper($text('currency') ?? 'USD'),
             bankAccount: $text('bank_account'),
             subtotal: Money::parse($text('subtotal')),
@@ -88,18 +93,5 @@ final readonly class ExtractedInvoice
             source: $source,
             unverified: $unverified,
         );
-    }
-
-    private static function date(?string $raw): ?string
-    {
-        if ($raw === null) {
-            return null;
-        }
-
-        try {
-            return Carbon::parse($raw)->toDateString();
-        } catch (Throwable) {
-            return null;
-        }
     }
 }

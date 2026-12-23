@@ -1,6 +1,6 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "johnlampa/invoice-engine",
+    "name": "johnlampa/invoice-processor",
     "type": "project",
     "description": "Reads supplier invoices, matches them to purchase orders and holds the ones a person should see.",
     "keywords": [

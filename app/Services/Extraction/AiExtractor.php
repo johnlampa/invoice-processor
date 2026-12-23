@@ -19,7 +19,7 @@ use UnexpectedValueException;
 class AiExtractor implements InvoiceExtractor
 {
     /** Getting one of these wrong sends money to the wrong place, or twice. */
-    private const VERIFIED = ['invoice_number', 'po_number', 'tax_id', 'bank_account', 'total'];
+    private const VERIFIED = ['invoice_number', 'po_number', 'tax_id', 'bank_account', 'invoice_date', 'due_date', 'total'];
 
     public function __construct(private PdfReader $pdf) {}
 

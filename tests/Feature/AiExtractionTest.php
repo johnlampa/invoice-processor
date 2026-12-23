@@ -44,6 +44,26 @@ class AiExtractionTest extends TestCase
         $this->assertSame(['invoice_number'], $invoice->unverified_fields);
     }
 
+    public function test_a_date_the_model_reformatted_is_held(): void
+    {
+        InvoiceReader::fake([['invoice_date' => '2026-04-12'] + $this->answer('03-clean-lighting.pdf')]);
+
+        $invoice = $this->send('03-clean-lighting.pdf');
+
+        $this->assertSame(InvoiceStatus::NeedsReview, $invoice->status);
+        $this->assertSame(['invoice_date'], $invoice->unverified_fields);
+    }
+
+    public function test_a_reissued_invoice_is_held_when_dates_could_be_read_two_ways(): void
+    {
+        InvoiceReader::fake([$this->answer('03-clean-lighting.pdf'), $this->answer('12-reissued-new-number.pdf')]);
+
+        $this->send('03-clean-lighting.pdf');
+        $reissued = $this->send('12-reissued-new-number.pdf');
+
+        $this->assertContains('possible_duplicate', array_column($reissued->findings, 'issue'));
+    }
+
     public function test_scans_are_sent_as_images_and_always_reviewed(): void
     {
         InvoiceReader::fake([$this->answer('25-scan-clean.pdf')]);
@@ -85,6 +105,11 @@ class AiExtractionTest extends TestCase
 
         foreach (['subtotal', 'tax', 'total'] as $field) {
             $sample[$field] = Money::decimal($sample[$field]);
+        }
+
+        // The stacked layout prints US dates.
+        foreach (['invoice_date', 'due_date'] as $field) {
+            $sample[$field] = date('m/d/Y', strtotime($sample[$field]));
         }
 
         $sample['lines'] = array_map(fn (array $line) => [

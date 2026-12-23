@@ -1,4 +1,4 @@
-# Invoice Engine
+# Invoice Processor
 
 Reads supplier invoices, matches them against purchase orders and deliveries, and approves the ones with nothing wrong. Everything else goes to a person, with the reasons.
 
@@ -66,7 +66,9 @@ Without AI, the app reads PDFs that print clear labels such as `Invoice No:`. Fo
 
 **The model copies, code calculates.** The model returns amounts as printed text. PHP parses them into integer cents and does all the arithmetic, so a model can't "fix" a total that is wrong.
 
-**The document text is the evidence.** Invoice number, order number, tax ID, bank account and total must appear in the PDF's own text. Scans have no text to compare with, so a person always sees them.
+**Dates are copied too.** `12/04/2026` is April or December depending on the country. Code tries both readings and uses the payment term to choose. If it still can't tell, a person decides. An earlier version let the model convert dates, and one misread month let a duplicate through.
+
+**The document text is the evidence.** Invoice number, order number, tax ID, bank account, dates and total must appear in the PDF's own text. Scans have no text to compare with, so a person always sees them.
 
 **A tax ID beats a name.** If the printed tax ID is unknown, a familiar company name isn't enough to match a vendor. That is how impostor invoices work.
 
