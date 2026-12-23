@@ -1,0 +1,98 @@
+{
+  "id": "invoiceUpload000",
+  "name": "Invoice upload",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "upload-invoice",
+        "formTitle": "Send an invoice to Harbor Supply",
+        "formDescription": "Attach one PDF per invoice.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Invoice",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".pdf",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "81154b01-a7d6-5d4b-9d0e-d4a3bd90a328",
+      "name": "Upload form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        200,
+        300
+      ],
+      "webhookId": "upload-invoice"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://app:8000/api/invoices",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "options": {
+          "timeout": 30000
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "Invoice"
+            },
+            {
+              "name": "source",
+              "value": "upload-form"
+            }
+          ]
+        }
+      },
+      "id": "74105b53-03fa-522e-867f-e52c986527ad",
+      "name": "Send to the app",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        420,
+        300
+      ],
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "invoiceEngineApi",
+          "name": "Invoice engine API"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    }
+  ],
+  "connections": {
+    "Upload form": {
+      "main": [
+        [
+          {
+            "node": "Send to the app",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "invoiceErrors000"
+  },
+  "active": false,
+  "pinData": {}
+}

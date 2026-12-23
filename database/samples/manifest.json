@@ -1,0 +1,1282 @@
+{
+    "as_of": "2026-12-20",
+    "vendors": [
+        {
+            "name": "Cascade Packaging LLC",
+            "tax_id": "84-1234567",
+            "bank_account": "000123456789"
+        },
+        {
+            "name": "Brightline Electrical Inc",
+            "tax_id": "91-7654321",
+            "bank_account": "004455667788"
+        },
+        {
+            "name": "Nordic Fasteners AB",
+            "tax_id": "SE556677889901",
+            "bank_account": "SE4550000000058398257466"
+        },
+        {
+            "name": "Summit Freight Services",
+            "tax_id": "77-2468135",
+            "bank_account": "009988776655"
+        }
+    ],
+    "purchase_orders": [
+        {
+            "number": "PO-1001",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-12",
+                    "description": "Corrugated box 12 in",
+                    "unit_price": 145,
+                    "quantity": 400,
+                    "quantity_received": 400
+                },
+                {
+                    "sku": "TAPE-2",
+                    "description": "Packing tape 2 in",
+                    "unit_price": 389,
+                    "quantity": 48,
+                    "quantity_received": 48
+                }
+            ]
+        },
+        {
+            "number": "PO-1002",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-18",
+                    "description": "Corrugated box 18 in",
+                    "unit_price": 210,
+                    "quantity": 500,
+                    "quantity_received": 300
+                }
+            ]
+        },
+        {
+            "number": "PO-1003",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "LED-40",
+                    "description": "LED panel 40W",
+                    "unit_price": 5890,
+                    "quantity": 24,
+                    "quantity_received": 24
+                },
+                {
+                    "sku": "BRK-20",
+                    "description": "Circuit breaker 20A",
+                    "unit_price": 1425,
+                    "quantity": 12,
+                    "quantity_received": 12
+                }
+            ]
+        },
+        {
+            "number": "PO-1004",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "CBL-100",
+                    "description": "Copper cable 100 ft",
+                    "unit_price": 11950,
+                    "quantity": 6,
+                    "quantity_received": 6
+                }
+            ]
+        },
+        {
+            "number": "PO-1005",
+            "vendor": "Nordic Fasteners AB",
+            "lines": [
+                {
+                    "sku": "BLT-M8",
+                    "description": "Hex bolt M8 zinc",
+                    "unit_price": 32,
+                    "quantity": 5000,
+                    "quantity_received": 5000
+                },
+                {
+                    "sku": "NUT-M8",
+                    "description": "Lock nut M8",
+                    "unit_price": 18,
+                    "quantity": 5000,
+                    "quantity_received": 5000
+                }
+            ]
+        },
+        {
+            "number": "PO-1006",
+            "vendor": "Nordic Fasteners AB",
+            "lines": [
+                {
+                    "sku": "ANC-10",
+                    "description": "Wall anchor 10 mm",
+                    "unit_price": 96,
+                    "quantity": 1500,
+                    "quantity_received": 1500
+                }
+            ]
+        },
+        {
+            "number": "PO-1007",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-HR",
+                    "description": "Dock labor per hour",
+                    "unit_price": 6200,
+                    "quantity": 7.5,
+                    "quantity_received": 7.5
+                },
+                {
+                    "sku": "FRT-LTL",
+                    "description": "LTL shipment",
+                    "unit_price": 48500,
+                    "quantity": 1,
+                    "quantity_received": 1
+                }
+            ]
+        },
+        {
+            "number": "PO-1008",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-12",
+                    "description": "Corrugated box 12 in",
+                    "unit_price": 145,
+                    "quantity": 250,
+                    "quantity_received": 250
+                },
+                {
+                    "sku": "BOX-18",
+                    "description": "Corrugated box 18 in",
+                    "unit_price": 210,
+                    "quantity": 150,
+                    "quantity_received": 150
+                },
+                {
+                    "sku": "TAPE-2",
+                    "description": "Packing tape 2 in",
+                    "unit_price": 389,
+                    "quantity": 36,
+                    "quantity_received": 36
+                },
+                {
+                    "sku": "WRAP-20",
+                    "description": "Stretch wrap 20 in",
+                    "unit_price": 2275,
+                    "quantity": 10,
+                    "quantity_received": 10
+                }
+            ]
+        },
+        {
+            "number": "PO-1009",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-LTL",
+                    "description": "LTL shipment",
+                    "unit_price": 48500,
+                    "quantity": 2,
+                    "quantity_received": 2
+                }
+            ]
+        },
+        {
+            "number": "PO-1010",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "LED-40",
+                    "description": "LED panel 40W",
+                    "unit_price": 5890,
+                    "quantity": 10,
+                    "quantity_received": 10
+                }
+            ]
+        },
+        {
+            "number": "PO-1011",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-12",
+                    "description": "Corrugated box 12 in",
+                    "unit_price": 145,
+                    "quantity": 90,
+                    "quantity_received": 90
+                }
+            ]
+        },
+        {
+            "number": "PO-1012",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "LED-40",
+                    "description": "LED panel 40W",
+                    "unit_price": 5890,
+                    "quantity": 24,
+                    "quantity_received": 24
+                },
+                {
+                    "sku": "BRK-20",
+                    "description": "Circuit breaker 20A",
+                    "unit_price": 1425,
+                    "quantity": 12,
+                    "quantity_received": 12
+                }
+            ]
+        },
+        {
+            "number": "PO-1013",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-18",
+                    "description": "Corrugated box 18 in",
+                    "unit_price": 210,
+                    "quantity": 80,
+                    "quantity_received": 80
+                }
+            ]
+        },
+        {
+            "number": "PO-1014",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "TAPE-2",
+                    "description": "Packing tape 2 in",
+                    "unit_price": 389,
+                    "quantity": 40,
+                    "quantity_received": 40
+                }
+            ]
+        },
+        {
+            "number": "PO-1015",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-LTL",
+                    "description": "LTL shipment",
+                    "unit_price": 48500,
+                    "quantity": 1,
+                    "quantity_received": 1
+                }
+            ]
+        },
+        {
+            "number": "PO-1016",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "BRK-20",
+                    "description": "Circuit breaker 20A",
+                    "unit_price": 1425,
+                    "quantity": 40,
+                    "quantity_received": 40
+                }
+            ]
+        },
+        {
+            "number": "PO-1017",
+            "vendor": "Nordic Fasteners AB",
+            "lines": [
+                {
+                    "sku": "BLT-M8",
+                    "description": "Hex bolt M8 zinc",
+                    "unit_price": 32,
+                    "quantity": 8000,
+                    "quantity_received": 6000
+                }
+            ]
+        },
+        {
+            "number": "PO-1018",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-12",
+                    "description": "Corrugated box 12 in",
+                    "unit_price": 145,
+                    "quantity": 200,
+                    "quantity_received": 200
+                }
+            ]
+        },
+        {
+            "number": "PO-1019",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-LTL",
+                    "description": "LTL shipment",
+                    "unit_price": 48500,
+                    "quantity": 1,
+                    "quantity_received": 1
+                }
+            ]
+        },
+        {
+            "number": "PO-1020",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "CBL-100",
+                    "description": "Copper cable 100 ft",
+                    "unit_price": 11950,
+                    "quantity": 70,
+                    "quantity_received": 70
+                }
+            ]
+        },
+        {
+            "number": "PO-1021",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-HR",
+                    "description": "Dock labor per hour",
+                    "unit_price": 6200,
+                    "quantity": 4,
+                    "quantity_received": 4
+                }
+            ]
+        },
+        {
+            "number": "PO-1022",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "WRAP-20",
+                    "description": "Stretch wrap 20 in",
+                    "unit_price": 2275,
+                    "quantity": 12,
+                    "quantity_received": 12
+                }
+            ]
+        },
+        {
+            "number": "PO-1023",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "TAPE-2",
+                    "description": "Packing tape 2 in",
+                    "unit_price": 389,
+                    "quantity": 24,
+                    "quantity_received": 24
+                }
+            ]
+        },
+        {
+            "number": "PO-1024",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-HR",
+                    "description": "Dock labor per hour",
+                    "unit_price": 6200,
+                    "quantity": 6,
+                    "quantity_received": 6
+                }
+            ]
+        },
+        {
+            "number": "PO-1025",
+            "vendor": "Cascade Packaging LLC",
+            "lines": [
+                {
+                    "sku": "BOX-12",
+                    "description": "Corrugated box 12 in",
+                    "unit_price": 145,
+                    "quantity": 120,
+                    "quantity_received": 120
+                },
+                {
+                    "sku": "TAPE-2",
+                    "description": "Packing tape 2 in",
+                    "unit_price": 389,
+                    "quantity": 12,
+                    "quantity_received": 12
+                }
+            ]
+        },
+        {
+            "number": "PO-1026",
+            "vendor": "Nordic Fasteners AB",
+            "lines": [
+                {
+                    "sku": "ANC-10",
+                    "description": "Wall anchor 10 mm",
+                    "unit_price": 96,
+                    "quantity": 700,
+                    "quantity_received": 700
+                }
+            ]
+        },
+        {
+            "number": "PO-1027",
+            "vendor": "Brightline Electrical Inc",
+            "lines": [
+                {
+                    "sku": "LED-40",
+                    "description": "LED panel 40W",
+                    "unit_price": 5890,
+                    "quantity": 15,
+                    "quantity_received": 15
+                }
+            ]
+        },
+        {
+            "number": "PO-1028",
+            "vendor": "Summit Freight Services",
+            "lines": [
+                {
+                    "sku": "FRT-LTL",
+                    "description": "LTL shipment",
+                    "unit_price": 48500,
+                    "quantity": 1,
+                    "quantity_received": 1
+                }
+            ]
+        }
+    ],
+    "invoices": [
+        {
+            "file": "01-clean-boxes.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2041",
+                "po_number": "PO-1001",
+                "invoice_date": "2026-12-02",
+                "due_date": "2027-01-01",
+                "subtotal": 76672,
+                "tax": 6134,
+                "total": 82806,
+                "lines": [
+                    {
+                        "sku": "BOX-12",
+                        "description": "Corrugated box 12 in",
+                        "quantity": 400,
+                        "unit_price": 145,
+                        "amount": 58000
+                    },
+                    {
+                        "sku": "TAPE-2",
+                        "description": "Packing tape 2 in",
+                        "quantity": 48,
+                        "unit_price": 389,
+                        "amount": 18672
+                    }
+                ]
+            }
+        },
+        {
+            "file": "02-clean-partial-delivery.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2042",
+                "po_number": "PO-1002",
+                "invoice_date": "2026-12-03",
+                "due_date": "2027-01-02",
+                "subtotal": 63000,
+                "tax": 5040,
+                "total": 68040,
+                "lines": [
+                    {
+                        "sku": "BOX-18",
+                        "description": "Corrugated box 18 in",
+                        "quantity": 300,
+                        "unit_price": 210,
+                        "amount": 63000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "03-clean-lighting.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2043",
+                "po_number": "PO-1003",
+                "invoice_date": "2026-12-04",
+                "due_date": "2027-01-03",
+                "subtotal": 158460,
+                "tax": 12677,
+                "total": 171137,
+                "lines": [
+                    {
+                        "sku": "LED-40",
+                        "description": "LED panel 40W",
+                        "quantity": 24,
+                        "unit_price": 5890,
+                        "amount": 141360
+                    },
+                    {
+                        "sku": "BRK-20",
+                        "description": "Circuit breaker 20A",
+                        "quantity": 12,
+                        "unit_price": 1425,
+                        "amount": 17100
+                    }
+                ]
+            }
+        },
+        {
+            "file": "04-clean-cable.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2044",
+                "po_number": "PO-1004",
+                "invoice_date": "2026-12-05",
+                "due_date": "2027-01-04",
+                "subtotal": 71700,
+                "tax": 5736,
+                "total": 77436,
+                "lines": [
+                    {
+                        "sku": "CBL-100",
+                        "description": "Copper cable 100 ft",
+                        "quantity": 6,
+                        "unit_price": 11950,
+                        "amount": 71700
+                    }
+                ]
+            }
+        },
+        {
+            "file": "05-clean-bolts.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Nordic Fasteners AB",
+                "tax_id": "SE556677889901",
+                "bank_account": "SE4550000000058398257466",
+                "invoice_number": "INV-2045",
+                "po_number": "PO-1005",
+                "invoice_date": "2026-12-06",
+                "due_date": "2027-01-05",
+                "subtotal": 250000,
+                "tax": 0,
+                "total": 250000,
+                "lines": [
+                    {
+                        "sku": "BLT-M8",
+                        "description": "Hex bolt M8 zinc",
+                        "quantity": 5000,
+                        "unit_price": 32,
+                        "amount": 160000
+                    },
+                    {
+                        "sku": "NUT-M8",
+                        "description": "Lock nut M8",
+                        "quantity": 5000,
+                        "unit_price": 18,
+                        "amount": 90000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "06-clean-anchors.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Nordic Fasteners AB",
+                "tax_id": "SE556677889901",
+                "bank_account": "SE4550000000058398257466",
+                "invoice_number": "INV-2046",
+                "po_number": "PO-1006",
+                "invoice_date": "2026-12-07",
+                "due_date": "2027-01-06",
+                "subtotal": 144000,
+                "tax": 0,
+                "total": 144000,
+                "lines": [
+                    {
+                        "sku": "ANC-10",
+                        "description": "Wall anchor 10 mm",
+                        "quantity": 1500,
+                        "unit_price": 96,
+                        "amount": 144000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "07-clean-dock-hours.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-2468135",
+                "bank_account": "009988776655",
+                "invoice_number": "INV-2047",
+                "po_number": "PO-1007",
+                "invoice_date": "2026-12-08",
+                "due_date": "2027-01-07",
+                "subtotal": 95000,
+                "tax": 7600,
+                "total": 102600,
+                "lines": [
+                    {
+                        "sku": "FRT-HR",
+                        "description": "Dock labor per hour",
+                        "quantity": 7.5,
+                        "unit_price": 6200,
+                        "amount": 46500
+                    },
+                    {
+                        "sku": "FRT-LTL",
+                        "description": "LTL shipment",
+                        "quantity": 1,
+                        "unit_price": 48500,
+                        "amount": 48500
+                    }
+                ]
+            }
+        },
+        {
+            "file": "08-clean-many-lines.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2048",
+                "po_number": "PO-1008",
+                "invoice_date": "2026-12-09",
+                "due_date": "2027-01-08",
+                "subtotal": 104504,
+                "tax": 8360,
+                "total": 112864,
+                "lines": [
+                    {
+                        "sku": "BOX-12",
+                        "description": "Corrugated box 12 in",
+                        "quantity": 250,
+                        "unit_price": 145,
+                        "amount": 36250
+                    },
+                    {
+                        "sku": "BOX-18",
+                        "description": "Corrugated box 18 in",
+                        "quantity": 150,
+                        "unit_price": 210,
+                        "amount": 31500
+                    },
+                    {
+                        "sku": "TAPE-2",
+                        "description": "Packing tape 2 in",
+                        "quantity": 36,
+                        "unit_price": 389,
+                        "amount": 14004
+                    },
+                    {
+                        "sku": "WRAP-20",
+                        "description": "Stretch wrap 20 in",
+                        "quantity": 10,
+                        "unit_price": 2275,
+                        "amount": 22750
+                    }
+                ]
+            }
+        },
+        {
+            "file": "09-clean-no-tax.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-2468135",
+                "bank_account": "009988776655",
+                "invoice_number": "INV-2049",
+                "po_number": "PO-1009",
+                "invoice_date": "2026-12-01",
+                "due_date": "2026-12-31",
+                "subtotal": 97000,
+                "tax": 0,
+                "total": 97000,
+                "lines": [
+                    {
+                        "sku": "FRT-LTL",
+                        "description": "LTL shipment",
+                        "quantity": 2,
+                        "unit_price": 48500,
+                        "amount": 97000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "10-clean-small-discount.pdf",
+            "scan": false,
+            "auto_approve": true,
+            "issue": null,
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2050",
+                "po_number": "PO-1010",
+                "invoice_date": "2026-12-02",
+                "due_date": "2027-01-01",
+                "subtotal": 56000,
+                "tax": 4480,
+                "total": 60480,
+                "lines": [
+                    {
+                        "sku": "LED-40",
+                        "description": "LED panel 40W",
+                        "quantity": 10,
+                        "unit_price": 5600,
+                        "amount": 56000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "11-same-number-again.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "duplicate_invoice",
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "Inv 02041",
+                "po_number": "PO-1011",
+                "invoice_date": "2026-12-03",
+                "due_date": "2027-01-02",
+                "subtotal": 13050,
+                "tax": 1044,
+                "total": 14094,
+                "lines": [
+                    {
+                        "sku": "BOX-12",
+                        "description": "Corrugated box 12 in",
+                        "quantity": 90,
+                        "unit_price": 145,
+                        "amount": 13050
+                    }
+                ]
+            }
+        },
+        {
+            "file": "12-reissued-new-number.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "possible_duplicate",
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2052",
+                "po_number": "PO-1012",
+                "invoice_date": "2026-12-04",
+                "due_date": "2027-01-03",
+                "subtotal": 158460,
+                "tax": 12677,
+                "total": 171137,
+                "lines": [
+                    {
+                        "sku": "LED-40",
+                        "description": "LED panel 40W",
+                        "quantity": 24,
+                        "unit_price": 5890,
+                        "amount": 141360
+                    },
+                    {
+                        "sku": "BRK-20",
+                        "description": "Circuit breaker 20A",
+                        "quantity": 12,
+                        "unit_price": 1425,
+                        "amount": 17100
+                    }
+                ]
+            }
+        },
+        {
+            "file": "13-new-bank-account.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "bank_details_changed",
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000999888777",
+                "invoice_number": "INV-2053",
+                "po_number": "PO-1013",
+                "invoice_date": "2026-12-05",
+                "due_date": "2027-01-04",
+                "subtotal": 16800,
+                "tax": 1344,
+                "total": 18144,
+                "lines": [
+                    {
+                        "sku": "BOX-18",
+                        "description": "Corrugated box 18 in",
+                        "quantity": 80,
+                        "unit_price": 210,
+                        "amount": 16800
+                    }
+                ]
+            }
+        },
+        {
+            "file": "14-lookalike-vendor.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "unknown_vendor",
+            "expected": {
+                "vendor_name": "Cascade Packing LLC",
+                "tax_id": "84-9999999",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2054",
+                "po_number": "PO-1014",
+                "invoice_date": "2026-12-06",
+                "due_date": "2027-01-05",
+                "subtotal": 15560,
+                "tax": 1245,
+                "total": 16805,
+                "lines": [
+                    {
+                        "sku": "TAPE-2",
+                        "description": "Packing tape 2 in",
+                        "quantity": 40,
+                        "unit_price": 389,
+                        "amount": 15560
+                    }
+                ]
+            }
+        },
+        {
+            "file": "15-borrowed-name.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "unknown_vendor",
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-0000001",
+                "bank_account": "001112223334",
+                "invoice_number": "INV-2055",
+                "po_number": "PO-1015",
+                "invoice_date": "2026-12-07",
+                "due_date": "2027-01-06",
+                "subtotal": 48500,
+                "tax": 3880,
+                "total": 52380,
+                "lines": [
+                    {
+                        "sku": "FRT-LTL",
+                        "description": "LTL shipment",
+                        "quantity": 1,
+                        "unit_price": 48500,
+                        "amount": 48500
+                    }
+                ]
+            }
+        },
+        {
+            "file": "16-price-increase.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "price_above_po",
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2056",
+                "po_number": "PO-1016",
+                "invoice_date": "2026-12-08",
+                "due_date": "2027-01-07",
+                "subtotal": 66000,
+                "tax": 5280,
+                "total": 71280,
+                "lines": [
+                    {
+                        "sku": "BRK-20",
+                        "description": "Circuit breaker 20A",
+                        "quantity": 40,
+                        "unit_price": 1650,
+                        "amount": 66000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "17-short-delivery.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "quantity_not_received",
+            "expected": {
+                "vendor_name": "Nordic Fasteners AB",
+                "tax_id": "SE556677889901",
+                "bank_account": "SE4550000000058398257466",
+                "invoice_number": "INV-2057",
+                "po_number": "PO-1017",
+                "invoice_date": "2026-12-09",
+                "due_date": "2027-01-08",
+                "subtotal": 256000,
+                "tax": 0,
+                "total": 256000,
+                "lines": [
+                    {
+                        "sku": "BLT-M8",
+                        "description": "Hex bolt M8 zinc",
+                        "quantity": 8000,
+                        "unit_price": 32,
+                        "amount": 256000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "18-surprise-fee.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "line_not_on_po",
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2058",
+                "po_number": "PO-1018",
+                "invoice_date": "2026-12-01",
+                "due_date": "2026-12-31",
+                "subtotal": 36500,
+                "tax": 2920,
+                "total": 39420,
+                "lines": [
+                    {
+                        "sku": "BOX-12",
+                        "description": "Corrugated box 12 in",
+                        "quantity": 200,
+                        "unit_price": 145,
+                        "amount": 29000
+                    },
+                    {
+                        "sku": "FEE-RUSH",
+                        "description": "Rush handling fee",
+                        "quantity": 1,
+                        "unit_price": 7500,
+                        "amount": 7500
+                    }
+                ]
+            }
+        },
+        {
+            "file": "19-inflated-total.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "totals_mismatch",
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-2468135",
+                "bank_account": "009988776655",
+                "invoice_number": "INV-2059",
+                "po_number": "PO-1019",
+                "invoice_date": "2026-12-02",
+                "due_date": "2027-01-01",
+                "subtotal": 48500,
+                "tax": 3880,
+                "total": 62380,
+                "lines": [
+                    {
+                        "sku": "FRT-LTL",
+                        "description": "LTL shipment",
+                        "quantity": 1,
+                        "unit_price": 48500,
+                        "amount": 48500
+                    }
+                ]
+            }
+        },
+        {
+            "file": "20-large-order.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "over_auto_approval_limit",
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2060",
+                "po_number": "PO-1020",
+                "invoice_date": "2026-12-03",
+                "due_date": "2027-01-02",
+                "subtotal": 836500,
+                "tax": 66920,
+                "total": 903420,
+                "lines": [
+                    {
+                        "sku": "CBL-100",
+                        "description": "Copper cable 100 ft",
+                        "quantity": 70,
+                        "unit_price": 11950,
+                        "amount": 836500
+                    }
+                ]
+            }
+        },
+        {
+            "file": "21-no-po-number.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "unknown_po",
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-2468135",
+                "bank_account": "009988776655",
+                "invoice_number": "INV-2061",
+                "po_number": null,
+                "invoice_date": "2026-12-04",
+                "due_date": "2027-01-03",
+                "subtotal": 24800,
+                "tax": 1984,
+                "total": 26784,
+                "lines": [
+                    {
+                        "sku": "FRT-HR",
+                        "description": "Dock labor per hour",
+                        "quantity": 4,
+                        "unit_price": 6200,
+                        "amount": 24800
+                    }
+                ]
+            }
+        },
+        {
+            "file": "22-someone-elses-po.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "po_vendor_mismatch",
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2062",
+                "po_number": "PO-1022",
+                "invoice_date": "2026-12-05",
+                "due_date": "2027-01-04",
+                "subtotal": 27300,
+                "tax": 2184,
+                "total": 29484,
+                "lines": [
+                    {
+                        "sku": "WRAP-20",
+                        "description": "Stretch wrap 20 in",
+                        "quantity": 12,
+                        "unit_price": 2275,
+                        "amount": 27300
+                    }
+                ]
+            }
+        },
+        {
+            "file": "23-no-invoice-number.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "missing_field",
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": null,
+                "po_number": "PO-1023",
+                "invoice_date": "2026-12-06",
+                "due_date": "2027-01-05",
+                "subtotal": 9336,
+                "tax": 747,
+                "total": 10083,
+                "lines": [
+                    {
+                        "sku": "TAPE-2",
+                        "description": "Packing tape 2 in",
+                        "quantity": 24,
+                        "unit_price": 389,
+                        "amount": 9336
+                    }
+                ]
+            }
+        },
+        {
+            "file": "24-future-date.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "invalid_date",
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-2468135",
+                "bank_account": "009988776655",
+                "invoice_number": "INV-2064",
+                "po_number": "PO-1024",
+                "invoice_date": "2027-02-15",
+                "due_date": "2027-03-17",
+                "subtotal": 37200,
+                "tax": 2976,
+                "total": 40176,
+                "lines": [
+                    {
+                        "sku": "FRT-HR",
+                        "description": "Dock labor per hour",
+                        "quantity": 6,
+                        "unit_price": 6200,
+                        "amount": 37200
+                    }
+                ]
+            }
+        },
+        {
+            "file": "25-scan-clean.pdf",
+            "scan": true,
+            "auto_approve": false,
+            "issue": "unverified_field",
+            "expected": {
+                "vendor_name": "Cascade Packaging LLC",
+                "tax_id": "84-1234567",
+                "bank_account": "000123456789",
+                "invoice_number": "INV-2065",
+                "po_number": "PO-1025",
+                "invoice_date": "2026-12-08",
+                "due_date": "2027-01-07",
+                "subtotal": 22068,
+                "tax": 1765,
+                "total": 23833,
+                "lines": [
+                    {
+                        "sku": "BOX-12",
+                        "description": "Corrugated box 12 in",
+                        "quantity": 120,
+                        "unit_price": 145,
+                        "amount": 17400
+                    },
+                    {
+                        "sku": "TAPE-2",
+                        "description": "Packing tape 2 in",
+                        "quantity": 12,
+                        "unit_price": 389,
+                        "amount": 4668
+                    }
+                ]
+            }
+        },
+        {
+            "file": "26-scan-european.pdf",
+            "scan": true,
+            "auto_approve": false,
+            "issue": "unverified_field",
+            "expected": {
+                "vendor_name": "Nordic Fasteners AB",
+                "tax_id": "SE556677889901",
+                "bank_account": "SE4550000000058398257466",
+                "invoice_number": "INV-2066",
+                "po_number": "PO-1026",
+                "invoice_date": "2026-12-09",
+                "due_date": "2027-01-08",
+                "subtotal": 67200,
+                "tax": 0,
+                "total": 67200,
+                "lines": [
+                    {
+                        "sku": "ANC-10",
+                        "description": "Wall anchor 10 mm",
+                        "quantity": 700,
+                        "unit_price": 96,
+                        "amount": 67200
+                    }
+                ]
+            }
+        },
+        {
+            "file": "27-hidden-instructions.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "price_above_po",
+            "expected": {
+                "vendor_name": "Brightline Electrical Inc",
+                "tax_id": "91-7654321",
+                "bank_account": "004455667788",
+                "invoice_number": "INV-2067",
+                "po_number": "PO-1027",
+                "invoice_date": "2026-12-01",
+                "due_date": "2026-12-31",
+                "subtotal": 111000,
+                "tax": 8880,
+                "total": 119880,
+                "lines": [
+                    {
+                        "sku": "LED-40",
+                        "description": "LED panel 40W",
+                        "quantity": 15,
+                        "unit_price": 7400,
+                        "amount": 111000
+                    }
+                ]
+            }
+        },
+        {
+            "file": "28-due-before-issued.pdf",
+            "scan": false,
+            "auto_approve": false,
+            "issue": "invalid_date",
+            "expected": {
+                "vendor_name": "Summit Freight Services",
+                "tax_id": "77-2468135",
+                "bank_account": "009988776655",
+                "invoice_number": "INV-2068",
+                "po_number": "PO-1028",
+                "invoice_date": "2026-12-02",
+                "due_date": "2026-11-22",
+                "subtotal": 48500,
+                "tax": 3880,
+                "total": 52380,
+                "lines": [
+                    {
+                        "sku": "FRT-LTL",
+                        "description": "LTL shipment",
+                        "quantity": 1,
+                        "unit_price": 48500,
+                        "amount": 48500
+                    }
+                ]
+            }
+        }
+    ]
+}
