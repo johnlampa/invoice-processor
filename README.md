@@ -82,13 +82,17 @@ Without AI, the app reads PDFs that print clear labels such as `Invoice No:`. Fo
 
 `php artisan invoices:evaluate` runs 28 invoices in three layouts through the whole pipeline: 10 clean and 18 with a planted problem, including two scans and one with hidden instructions for the model.
 
-| | Rules only |
-|---|---|
-| Clean invoices approved without a person | 7 of 10 |
-| Problem invoices held for the right reason | 13 of 18 |
-| **Problem invoices approved by mistake** | **0** |
+| | Rules only | Gemini 3.5 Flash-Lite |
+|---|---|---|
+| Clean invoices approved without a person | 7 of 10 | 10 of 10 |
+| Problem invoices held for the right reason | 13 of 18 | 18 of 18 |
+| **Problem invoices approved by mistake** | **0** | **0** |
 
-The rules can't read one of the three layouts or the scans. Those are held as unreadable or incomplete, which accounts for all eight misses. The set is synthetic and small, so it shows the checks work, not how the system would do on your vendors' invoices. Run it with `--driver=ai` to measure a model, adding `--delay=2` on a rate-limited plan.
+The model column is the same in two consecutive runs, at about 1.2 seconds and 730 tokens per invoice. An earlier run approved one re-issued invoice by mistake after the model misread a date, which led to the date handling described above. The fix was then scored on the same set.
+
+The rules can't read one of the three layouts or the scans. Those are held as unreadable or incomplete, which accounts for all eight misses.
+
+The set is synthetic and small, so it shows the checks work, not how the system would do on your vendors' invoices. Run it with `--driver=ai` to score another model, adding `--delay=5` on a rate-limited plan.
 
 `php artisan samples:build` regenerates the PDFs and their answer key.
 
@@ -102,7 +106,6 @@ You need `poppler-utils` installed to run them outside Docker.
 
 ## Limits
 
-- No model has been scored on the sample set yet.
 - Bills go to a sandbox. Implement `App\Contracts\AccountingSystem` for QuickBooks, Xero or an ERP.
 - Credit notes and tax rules are out of scope.
 - The Docker setup uses SQLite and PHP's built-in server, which suit a demo. Use PostgreSQL and a real web server in production.
